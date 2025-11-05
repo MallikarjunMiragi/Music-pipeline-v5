@@ -1,0 +1,517 @@
+{
+  "success": true,
+  "total_tracks": 20,
+  "timestamp": "2025-11-05T20:43:14.677731",
+  "top_tracks": [
+    {
+      "track_id": "track_0",
+      "song_name": "Trending Song 1",
+      "artist_name": "Popular Artist 1",
+      "album_name": "Album 1",
+      "language": "hindi",
+      "popularity_score": 80,
+      "play_count": 100000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_1",
+      "song_name": "Trending Song 2",
+      "artist_name": "Popular Artist 2",
+      "album_name": "Album 2",
+      "language": "punjabi",
+      "popularity_score": 81,
+      "play_count": 150000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_2",
+      "song_name": "Trending Song 3",
+      "artist_name": "Popular Artist 3",
+      "album_name": "Album 3",
+      "language": "tamil",
+      "popularity_score": 82,
+      "play_count": 200000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_3",
+      "song_name": "Trending Song 4",
+      "artist_name": "Popular Artist 4",
+      "album_name": "Album 4",
+      "language": "telugu",
+      "popularity_score": 83,
+      "play_count": 250000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_4",
+      "song_name": "Trending Song 5",
+      "artist_name": "Popular Artist 5",
+      "album_name": "Album 5",
+      "language": "hindi",
+      "popularity_score": 84,
+      "play_count": 300000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_5",
+      "song_name": "Trending Song 6",
+      "artist_name": "Popular Artist 6",
+      "album_name": "Album 6",
+      "language": "punjabi",
+      "popularity_score": 85,
+      "play_count": 350000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_6",
+      "song_name": "Trending Song 7",
+      "artist_name": "Popular Artist 7",
+      "album_name": "Album 7",
+      "language": "tamil",
+      "popularity_score": 86,
+      "play_count": 400000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_7",
+      "song_name": "Trending Song 8",
+      "artist_name": "Popular Artist 8",
+      "album_name": "Album 8",
+      "language": "telugu",
+      "popularity_score": 87,
+      "play_count": 450000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_8",
+      "song_name": "Trending Song 9",
+      "artist_name": "Popular Artist 9",
+      "album_name": "Album 9",
+      "language": "hindi",
+      "popularity_score": 88,
+      "play_count": 500000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_9",
+      "song_name": "Trending Song 10",
+      "artist_name": "Popular Artist 10",
+      "album_name": "Album 10",
+      "language": "punjabi",
+      "popularity_score": 89,
+      "play_count": 550000,
+      "cleaned": true
+    }
+  ],
+  "languages": {
+    "hindi": 5,
+    "punjabi": 5,
+    "tamil": 5,
+    "telugu": 5
+  },
+  "avg_popularity": 89.5,
+  "database_records": 20,
+  "pipeline_logs": [
+    {
+      "id": 59,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T20:43:14.674585",
+      "details": ""
+    },
+    {
+      "id": 58,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T20:43:14.171972",
+      "details": ""
+    },
+    {
+      "id": 57,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T20:43:14.171009",
+      "details": ""
+    },
+    {
+      "id": 56,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T20:43:14.167628",
+      "details": ""
+    },
+    {
+      "id": 55,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T20:43:14.166023",
+      "details": ""
+    },
+    {
+      "id": 54,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:36.131967",
+      "details": ""
+    },
+    {
+      "id": 53,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:36.122591",
+      "details": ""
+    },
+    {
+      "id": 52,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:35.618625",
+      "details": ""
+    },
+    {
+      "id": 51,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:35.616707",
+      "details": ""
+    },
+    {
+      "id": 50,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:35.613231",
+      "details": ""
+    },
+    {
+      "id": 49,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:26:35.610520",
+      "details": ""
+    },
+    {
+      "id": 48,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.664624",
+      "details": ""
+    },
+    {
+      "id": 47,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.656981",
+      "details": ""
+    },
+    {
+      "id": 46,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.154212",
+      "details": ""
+    },
+    {
+      "id": 45,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.151916",
+      "details": ""
+    },
+    {
+      "id": 44,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.148836",
+      "details": ""
+    },
+    {
+      "id": 43,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T19:02:32.145651",
+      "details": ""
+    },
+    {
+      "id": 42,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.924789",
+      "details": ""
+    },
+    {
+      "id": 41,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.916635",
+      "details": ""
+    },
+    {
+      "id": 40,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.413040",
+      "details": ""
+    },
+    {
+      "id": 39,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.411695",
+      "details": ""
+    },
+    {
+      "id": 38,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.408670",
+      "details": ""
+    },
+    {
+      "id": 37,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:45.405923",
+      "details": ""
+    },
+    {
+      "id": 36,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:17.366357",
+      "details": ""
+    },
+    {
+      "id": 35,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:17.358978",
+      "details": ""
+    },
+    {
+      "id": 34,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:16.854750",
+      "details": ""
+    },
+    {
+      "id": 33,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:16.853105",
+      "details": ""
+    },
+    {
+      "id": 32,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:16.848585",
+      "details": ""
+    },
+    {
+      "id": 31,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:52:16.845515",
+      "details": ""
+    },
+    {
+      "id": 30,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.628227",
+      "details": ""
+    },
+    {
+      "id": 29,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.624957",
+      "details": ""
+    },
+    {
+      "id": 28,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.122044",
+      "details": ""
+    },
+    {
+      "id": 27,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.120623",
+      "details": ""
+    },
+    {
+      "id": 26,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.114640",
+      "details": ""
+    },
+    {
+      "id": 25,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:37:43.110729",
+      "details": ""
+    },
+    {
+      "id": 24,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:26.176505",
+      "details": ""
+    },
+    {
+      "id": 23,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:26.168205",
+      "details": ""
+    },
+    {
+      "id": 22,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:25.664249",
+      "details": ""
+    },
+    {
+      "id": 21,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:25.661977",
+      "details": ""
+    },
+    {
+      "id": 20,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:25.652969",
+      "details": ""
+    },
+    {
+      "id": 19,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:29:25.649651",
+      "details": ""
+    },
+    {
+      "id": 18,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.936149",
+      "details": ""
+    },
+    {
+      "id": 17,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.927158",
+      "details": ""
+    },
+    {
+      "id": 16,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.424276",
+      "details": ""
+    },
+    {
+      "id": 15,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.422230",
+      "details": ""
+    },
+    {
+      "id": 14,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.419150",
+      "details": ""
+    },
+    {
+      "id": 13,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:25:51.415250",
+      "details": ""
+    },
+    {
+      "id": 12,
+      "stage": "REVERSE_ETL",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:13:20.275895",
+      "details": ""
+    },
+    {
+      "id": 11,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:13:20.273421",
+      "details": ""
+    },
+    {
+      "id": 10,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:13:19.771298",
+      "details": ""
+    }
+  ]
+}

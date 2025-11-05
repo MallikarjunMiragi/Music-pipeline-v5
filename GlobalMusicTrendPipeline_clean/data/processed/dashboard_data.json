@@ -1,0 +1,157 @@
+{
+  "success": true,
+  "total_tracks": 20,
+  "timestamp": "2025-11-05T18:14:20.063270",
+  "top_tracks": [
+    {
+      "track_id": "track_0",
+      "song_name": "Trending Song 1",
+      "artist_name": "Popular Artist 1",
+      "album_name": "Album 1",
+      "language": "hindi",
+      "popularity_score": 80,
+      "play_count": 100000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_1",
+      "song_name": "Trending Song 2",
+      "artist_name": "Popular Artist 2",
+      "album_name": "Album 2",
+      "language": "punjabi",
+      "popularity_score": 81,
+      "play_count": 150000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_2",
+      "song_name": "Trending Song 3",
+      "artist_name": "Popular Artist 3",
+      "album_name": "Album 3",
+      "language": "tamil",
+      "popularity_score": 82,
+      "play_count": 200000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_3",
+      "song_name": "Trending Song 4",
+      "artist_name": "Popular Artist 4",
+      "album_name": "Album 4",
+      "language": "telugu",
+      "popularity_score": 83,
+      "play_count": 250000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_4",
+      "song_name": "Trending Song 5",
+      "artist_name": "Popular Artist 5",
+      "album_name": "Album 5",
+      "language": "hindi",
+      "popularity_score": 84,
+      "play_count": 300000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_5",
+      "song_name": "Trending Song 6",
+      "artist_name": "Popular Artist 6",
+      "album_name": "Album 6",
+      "language": "punjabi",
+      "popularity_score": 85,
+      "play_count": 350000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_6",
+      "song_name": "Trending Song 7",
+      "artist_name": "Popular Artist 7",
+      "album_name": "Album 7",
+      "language": "tamil",
+      "popularity_score": 86,
+      "play_count": 400000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_7",
+      "song_name": "Trending Song 8",
+      "artist_name": "Popular Artist 8",
+      "album_name": "Album 8",
+      "language": "telugu",
+      "popularity_score": 87,
+      "play_count": 450000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_8",
+      "song_name": "Trending Song 9",
+      "artist_name": "Popular Artist 9",
+      "album_name": "Album 9",
+      "language": "hindi",
+      "popularity_score": 88,
+      "play_count": 500000,
+      "cleaned": true
+    },
+    {
+      "track_id": "track_9",
+      "song_name": "Trending Song 10",
+      "artist_name": "Popular Artist 10",
+      "album_name": "Album 10",
+      "language": "punjabi",
+      "popularity_score": 89,
+      "play_count": 550000,
+      "cleaned": true
+    }
+  ],
+  "languages": {
+    "hindi": 5,
+    "punjabi": 5,
+    "tamil": 5,
+    "telugu": 5
+  },
+  "avg_popularity": 89.5,
+  "database_records": 20,
+  "pipeline_logs": [
+    {
+      "id": 5,
+      "stage": "ETL_STREAM",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:14:20.061822",
+      "details": ""
+    },
+    {
+      "id": 4,
+      "stage": "ML_PROCESSING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:14:19.559740",
+      "details": ""
+    },
+    {
+      "id": 3,
+      "stage": "STORAGE",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:14:19.558946",
+      "details": ""
+    },
+    {
+      "id": 2,
+      "stage": "CLEANING",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:14:19.557368",
+      "details": ""
+    },
+    {
+      "id": 1,
+      "stage": "COLLECTION",
+      "status": "SUCCESS",
+      "records_count": 20,
+      "timestamp": "2025-11-05T18:14:19.556807",
+      "details": ""
+    }
+  ]
+}
